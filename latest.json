@@ -1,5 +1,10 @@
 {
-  "version": "4.1.6",
-  "notes": "Inspector 改成獨立視窗；開啟檔案可選專案；專案會記住曲線顏色；搬家後雙擊專案檔會自己找程式。舊授權碼仍可啟用。",
-  "published": "2026-12-30"
+  "version": "4.1.7",
+  "notes": "設定裡可以檢查並安裝新版。有新版時右下角會提示，按立即更新才下載換檔。舊授權碼仍可啟用。",
+  "published": "2026-12-30",
+  "filename": "SFRA_Analysis_System_V4.1.7.exe",
+  "size_bytes": 71809100,
+  "sha256": "e002327251e89848b0ebdedf05add2b2d07c0b2cd2d80ad49ced8030ee04f9d3",
+  "download_url": "https://github.com/WinIsHonorr/sfra-release-feed/releases/download/v4.1.7/SFRA_Analysis_System_V4.1.7.exe",
+  "sig": "Ja4FAAWmXBFDwDMdYmBGlcR+iJG52BFrqtyqX4VhalDWacO7MkrbLXgzgKadZSOZOhSCil5aJ/bFI13BWMCxUwWq6xj+qOyh8eoTQy5DyZez6IYDNn0xhzf0B3Y5TKCWut4sfPvQCpoaUyujoJprP1s522drQ67UEcmgVdpqKvdKGOVgRT5xfCJbArcf5fWz5cGSSWQZlwreARckm3Mv4yW0agf2+EIvx1g9OquAE9qKC6eodkinaRA1xG3+S27QUAZses9PLrKsXG1bZy+c4x9QUgSIMqrxvJEHXh3SSRBa12OBbLdr2avo7+ufYSjNy7sUxG1Q2hRvE3M59x/SAw=="
 }
