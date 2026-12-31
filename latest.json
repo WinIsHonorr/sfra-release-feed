@@ -1,10 +1,17 @@
 {
-  "version": "4.1.8",
-  "notes": "更換有效授權前會先確認，並用紅字列出新舊授權的期限。舊授權碼仍可啟用。",
+  "version": "4.1.9",
+  "notes": "主程式檔名改為 Stevens_toolkit；手動檢查更新而沒有新版時會跳出提示。舊授權碼仍可啟用。",
   "published": "2026-12-30",
-  "filename": "SFRA_Analysis_System_V4.1.8.exe",
-  "size_bytes": 71817765,
-  "sha256": "6f146bcb56d101652f14c101520eea4aeea3d2dff646d6e64a28f661a62fe938",
-  "download_url": "https://github.com/WinIsHonorr/sfra-release-feed/releases/download/v4.1.8/SFRA_Analysis_System_V4.1.8.exe",
-  "sig": "dM4O5gz8M13wGiSoUJK1md5F0PUoVw/IWasuLoMd8r72GhYNJjdvusGlGQ63oPZKx9rAlnlojyEGmNUomum5E9pmPV6cVhVir8vJwHKdTCcJtSjsJUNifOY6fbUconrFYQPPJmJfnPRaBKz2ZR8p71yJ2+/8PgsOSjn/Qq14nIzwR+ZqNSCJOcIBt0Bjrg+lQmsJVUECQ0IuUGPA+gIE6ANurNz1RAO33SJGwyXbVuK5GMUFtYtQO8Z8KypsaRNnoqR3jdoIv5LpHcI60cu9HcL5zqa9pYRd43eFmOXg9lRyTDvTVVulVLWaDpI2i6PzcV+HO32X8zg9J/0r8O7FeQ=="
+  "filename": "SFRA_Analysis_System_V4.1.9.exe",
+  "size_bytes": 71817228,
+  "sha256": "919da8fe92ca34345f528ca18817a9096ef49bebf04e528674a65c43926e583d",
+  "download_url": "https://github.com/WinIsHonorr/sfra-release-feed/releases/download/v4.1.9/SFRA_Analysis_System_V4.1.9.exe",
+  "sig": "B/STZgGD7bmUoPX3/p5zeD4+11/4LRHsd3Ik8woCc9ltWbYPEEEqJE7/PzfLRYg+bxjEzrOnXn3WrT/R6y+L/syheSDnyR01WDzkw958wge0ACxnZE41X02jL5fOQPkNX91+b2Fjv0aOZWJMMW5QA8NSQFJsgOF3teWyJn63I2eSmNsvAU0L0jnTIwEPo7ZGxEb/AgXYLWTvblKM6CdAH9NJyH46Z2LLnecJQL4bvjP/a5nNvnzXLnR25hGa5+vAnpSZpVPtAngFHYpZbr+MlZaCejwAkCVWgvHmhSe7ldvSzUZZXQRK5wLTXOStoH6cBXnTfrC6BYdSjLi2mhMZrA==",
+  "renamed": {
+    "filename": "Stevens_toolkit_V4.1.9.exe",
+    "size_bytes": 71817228,
+    "sha256": "919da8fe92ca34345f528ca18817a9096ef49bebf04e528674a65c43926e583d",
+    "download_url": "https://github.com/WinIsHonorr/sfra-release-feed/releases/download/v4.1.9/Stevens_toolkit_V4.1.9.exe",
+    "sig": "qm11ocKDl56J6x+3MeNZaOUXk6c2AFYFhxbixcpZ+7faoN1peraPshyhquFgRK5yX79luoNVGIqtrH3TUZ+R/zwvNDIsUGbm7+ekYMEl+uEP3d6jeOEWPYXJw6aMkKLuces+YU81/YfiMorLICse2x43O538b/qOcKk0B4ppx2jsIkZOKnz+oGZTHesLTwXgW/4QjTSZ3gMC6bB2kMPLb2fAkgaoWaloxmv4qFBRkrrKG7VsqZx4HgIG2uJWkOYF1oWX9nc3gwSE2X+IxVrhvEVqCFEmC+EUXl8xrL/doiqa0qdPhl/nJCkgcxNQxtTS7STa0tVUqWKkNFEicki7Mw=="
+  }
 }
