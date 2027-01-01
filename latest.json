@@ -1,29 +1,31 @@
 {
-  "version": "4.2.2",
-  "notes": "主圖、診斷中心與 PDF 用同一套比對組合。比較組合取消勾選後不會比到錯的曲線。這一版必須更新。舊授權碼仍可啟用。",
-  "published": "2027-01-01",
-  "filename": "SFRA_Analysis_System_V4.2.2.exe",
-  "size_bytes": 54851178,
-  "sha256": "0aaaa884f10b27a86409b7a938067bdb151229b76e656a655f9bea5ca9734a00",
-  "download_url": "https://github.com/WinIsHonorr/sfra-release-feed/releases/download/v4.2.2/SFRA_Analysis_System_V4.2.2.exe",
-  "sig": "Qfht7TSKXhbf3miXkzfpe86d4qeYnj8jH4lKzXhi2WbbP4l/6TifwLK9q2aO70sWuFdOruO09Dx/0x9Hiu8UAJVgkU3TeHwnxhjAOwtQeZcnRE4zWkCNg/hFu2FcBpHk59yw6T0K6WBSSxS3RKT8yPX+GLhepiNRKI+cJFglprTwmuExbjH25RwCiOQiFvw7bPyKkW8h/Sw/9FGb+y3lp3Y3efqRCbCORYPeKMOpEmsy5RiDBH85AYPsCKYuiarGo15hEOSZGqB+mt6wNnipf162ugPAHdItlhEyB07yOO/4GxejADbcHhgImkigUN+6BhaqOuH2F+RDwB5HKQotqg==",
+  "version": "4.2.3",
+  "notes": "頻段沒量完時改顯示部分頻段未量測。比較組合刪改後不會留下舊配對。PDF 頁碼連續，選取列色塊與勾選框也看得清楚。舊授權碼仍可啟用。",
+  "published": "2027-01-02",
+  "filename": "SFRA_Analysis_System_V4.2.3.exe",
+  "size_bytes": 54840955,
+  "sha256": "08cad8370bd899d07c5567f3016573b450c33ed4c6a5503b504ff6070266ff56",
+  "download_url": "https://github.com/WinIsHonorr/sfra-release-feed/releases/download/v4.2.3/SFRA_Analysis_System_V4.2.3.exe",
+  "sig": "s/jBevCIeMtMZ4odhPocdinnn01v5DycY6YNDXEApDA4g7iDFtniR+wcfqz7BCAQwt6Qn7nj2XzgPA2Gu+c+s8mSTGmoT5+Rsh09Kq7J7nDbeoAbhomTB/LYD1KBGMEDpmE3LacWaCMSxRaqQTDFrZpnZy1QfjXcaYMaWI0phDZCsC22osY/P6bP9A3cRBFVitk5JEzZF2+Ra+/Rqmfj75ArGLswgF7akqIx+GjhGbvV6SOlXY8sqt5whqMV2lrBlL/0g6kulpmtGxBjfQGyAikct2DTe+ZH6UjNPTZYVK/e0rXH4fZgFg3KTDQcI6MmvuYYG5Uz0qVxUZmcoXv4WA==",
   "renamed": {
-    "filename": "Stevens_toolkit_V4.2.2.exe",
-    "size_bytes": 54851178,
-    "sha256": "0aaaa884f10b27a86409b7a938067bdb151229b76e656a655f9bea5ca9734a00",
-    "download_url": "https://github.com/WinIsHonorr/sfra-release-feed/releases/download/v4.2.2/Stevens_toolkit_V4.2.2.exe",
-    "sig": "ZrsyOMbM5eJpH3fmlhjHJZo/r5JwAeh6/fo+Cr0ovUKhDwFTpx+37eIes9gpwf4TsjFYJBv37pVpbimPCI+CeALjQOVNI2KC0ekkiRu/f5SUnb0ye4e+Rafo6He7mDxVO+F/2cFdCyMFG+hQvVoOYW2spFd//denEG4mSH/aND5DE+r1yeFp2Vg4MiqQwJbslbthdD1JM2r05XSKBVcJWLG4HonvywDq83IgT2KiCGaFTdZGnffA6uW8oKoBKaA3YP/cqCOga8SSCd+JpZuMJ1wJJu3L5jz4VP/32gtD07vjAd7BT5I1aAW5otphp/ph9mdVmR9pNNpz0GltWpSd7A=="
+    "filename": "Stevens_toolkit_V4.2.3.exe",
+    "size_bytes": 54840955,
+    "sha256": "08cad8370bd899d07c5567f3016573b450c33ed4c6a5503b504ff6070266ff56",
+    "download_url": "https://github.com/WinIsHonorr/sfra-release-feed/releases/download/v4.2.3/Stevens_toolkit_V4.2.3.exe",
+    "sig": "NnbF6vqE0I3ADL8IgYcmoaWcAbUmZrtx5WzU8kNc3FIlCiQWjjEzljWz4wp0uqDmVXOvzmJNurXte1CDhelSQRL1hyRPIoNdYKt3FVBbkXJEu9jnUa2UQtIvXbB9I6bALyENBwEccnCDMMSaqZXwMlVAHuwGYhAp7z+xxvqPdRkRMnvBkGJZ8f9Fb00iB/dIPsdhB8MuiT/ueHCY8tM7ZKHWmngeVjgxU4fKvi35RvKtW8TYNqZ/K5kbyRZ4Pj+rqIu1/U18DEam4q+0LzcOQZkggr2af+pMHlIYJ/tjDBzA8KDlXAAo1ADN4z8FdFaGeF0e4uFXe2DcJPBTnmOwjQ=="
   },
   "update_info": {
     "changes": [
-      "比較組合取消勾選或重排後，不會再比到錯的曲線",
-      "有基準線、原廠對現地或明確配對時，主圖、診斷中心與 PDF 列出相同比對",
-      "狀態卡顯示實際可比對組數；明確配對會顯示配對模式 x/N",
-      "更新後檔名改為 Stevens_toolkit_V4.2.2.exe，舊捷徑要重新建立"
+      "頻段沒量完時，主圖、診斷中心與 PDF 改顯示部分頻段未量測",
+      "狀態卡依實際判定顯示；比較組合刪改後會解除舊配對",
+      "明確配對變成 0 組時，差異子圖不再自己選前兩條",
+      "略過診斷頁或說明頁時，PDF 頁碼仍連續",
+      "淺色與深色主題下，選取列的曲線色塊與勾選框看得清楚",
+      "更新後檔名改為 Stevens_toolkit_V4.2.3.exe，舊捷徑要重新建立"
     ],
     "force_below": "4.2.2",
     "force_versions": [],
     "reason": "比對組合在取消勾選、重排或刪除後可能比到錯的曲線。這一版必須更新。",
-    "sig": "bUF90GKguoXsA6XDLVxpLtaaO+BlYhw/rRzzHM1CEXs8DmJiBW4y8chpMC6Bf+NuuMe4z2jnRLfbT9ioTxuIyU/3eb2L0Mj9Pza7qheAAh68VPQjXOn1nFm1dLjRpsr2ucgWfwjcs/9u6IU8yMOY400MA4QAl3pkUAjaw1QBsuNB0K0fj+KegGYHGx9Y4lZJd8oFF6s/x8feo9Q+QVWEPorA509Z6SVtuXx6WC5uMbKoIiTCDSQtwuI9SiDIzpNLMhYqpS+vp88RAAbVlmmDFSDPKbw7n3uxg/XDuFtFAjPPR3ZjKtmv6K/+NMv/IzDyrojpAJFuY0DCLhRwtg6z8A=="
+    "sig": "XyH7dZYejWp5w/CsO5O7jzlC4lNVgZvfqNKnBeHfiLOAmM1sig/UJdDFpjCzhyRZ8fun9L0ORcvH9gMSGxKdVNnzstFkk9nEfu8Exn9hxclz2bW5ubXJi4F9UKORWUdiRLghnIeJtbf3pBPvZRqWkKPk9MC3eWm+920UbsPDn2WP4ivYGaYBk3nQ6csf+gxkdDVYVGXGVt56b9GUB9v1k8PxOd/+kIiiCn+YYdXxFVvsQAuwW+x1rIa4lHgSlsKgkXeuMdPJ+4aCEC2RO8UCq3n7vl+dNFTCTC9asV+1awMmEsWDfFV1a4xg2XYkwGnvXKTuptZehRbv1Js5zE+rIA=="
   }
 }
