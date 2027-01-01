@@ -1,17 +1,28 @@
 {
-  "version": "4.2.0",
-  "notes": "從舊版在軟體裡更新後會直接重新開啟，不再跳出錯誤。舊授權碼仍可啟用。",
+  "version": "4.2.1",
+  "notes": "從舊版在軟體裡更新後會直接重新開啟。更新時看得到這一版改了什麼。舊授權碼仍可啟用。",
   "published": "2027-01-01",
-  "filename": "SFRA_Analysis_System_V4.2.0.exe",
-  "size_bytes": 54899321,
-  "sha256": "05968a90ae55b9ef2f4e947a759a23a7610ef4996770f912f21119414b3a96af",
-  "download_url": "https://github.com/WinIsHonorr/sfra-release-feed/releases/download/v4.2.0/SFRA_Analysis_System_V4.2.0.exe",
-  "sig": "0MffW3cFKGKGQqM0ebEbiimzJK15MI0MKbz8IG6glN32MsTdW6qcUkdjQf3zuY4QBHEbFXPCicSAxbu3dgSKkELAM4f7j0xj5qT3g7nnEhF1ZkjlREMhcEwIxmVRl0qWEMs07twnAgz1MGEI0lSrymBV6t+zRISlKazYRY1AdJUKRHbsqhALIESsGhcYj842OMsvq7yBDcpGYB1ZAwiehnsxssU/Ioy/OIGdCI+Ms4qnVTVJH07eBSBZ0WP3jXbraoT/BsPPvv2aXamjoXXaEfiXYRdrAptSJkCa3+DhU6roE4C3L8BqJXex6Rs1kMfQAjyFPAKxkgsR3ZDIXUseng==",
+  "filename": "SFRA_Analysis_System_V4.2.1.exe",
+  "size_bytes": 54898243,
+  "sha256": "766d67beb495ffccf56a3b0b3ca8315e97cc835d4e289515f6fb63e9684c7cf4",
+  "download_url": "https://github.com/WinIsHonorr/sfra-release-feed/releases/download/v4.2.1/SFRA_Analysis_System_V4.2.1.exe",
+  "sig": "PY0IMHBHb468InKoIiyOQO9gAjyr6irhr0Wju5GCxfIcxbmeEepoQnkNFSbHGrgMgBzkXWMg2+PakAokkEzW9jhsf5dTAr0Qgz2bUtviYM+VthozJT5/8WEwMPTb8gD8RFyALjD61KMaNeqWR3RjZpLGRNQBJ+j4dvxvoF7SdH+vZYxW6HDRUmoqmmt2ucBScJKJg4ZppWY5uYqM++bqUcof9JGptTITnNtzvP2+IzzxjRNbwn0pa8P4dfm6Wgxpvq+fInaKAOegj1WABirxpkkTN+tF6iepMte7TqmvbA8zn+rLXfv100SSyibz7t4CeK5rg5YvpnP6SJXicX56RA==",
   "renamed": {
-    "filename": "Stevens_toolkit_V4.2.0.exe",
-    "size_bytes": 54899321,
-    "sha256": "05968a90ae55b9ef2f4e947a759a23a7610ef4996770f912f21119414b3a96af",
-    "download_url": "https://github.com/WinIsHonorr/sfra-release-feed/releases/download/v4.2.0/Stevens_toolkit_V4.2.0.exe",
-    "sig": "lhvrZidTXPeq/buykVUvMg0FYEc066ti2EMtlWlASgikZlHyDKsYsqzwtd1Au4iqmXbuHu74pXzQ8MHTyDOJX2zTj9mRQpBDBoDhGCGpzPV/my74Okyj09c5bkyDP7qV7dj+aP4BaFoiS2YDnR13r7eAlxapoe1m1kz79v4RvQ2KgvOs8IYO3yJ3sSxCCAZif0ZECWt5BrATOGCNj25v8npoJOw7n9p6j2H+W6DfdHiwprE8hQwOO/i5CiMtO8k2F/EJZsnzS1gOzRRTSMQhGEofudCfQaiJ35X+K+ENz2z+MPBiamDO1LwzqM8VhGUUU5eYCHARgA2oxBEagmUb+g=="
+    "filename": "Stevens_toolkit_V4.2.1.exe",
+    "size_bytes": 54898243,
+    "sha256": "766d67beb495ffccf56a3b0b3ca8315e97cc835d4e289515f6fb63e9684c7cf4",
+    "download_url": "https://github.com/WinIsHonorr/sfra-release-feed/releases/download/v4.2.1/Stevens_toolkit_V4.2.1.exe",
+    "sig": "qYZg9cAyke7NhOMmKaNHP2fcJ6VpR1PuF+KMACdhSWm+PYng03+Mz23R/AUyp2sZHKkuzVklz9epYquaw+n1gZwMKPU38htZu84OI9d7pDlpDfRGS82ZiI2q0Ty3BK3OZm6qp/qcheIzJdQ0ozCuaKNyTtYyox6AAMKru0R/MNcWS4VXIxRgVQ48sM7E+8a50WuZp3uh3+1xK6Jsa3NlqK2YB97yDsSfx3/xRwZj2lfwqy612oDKgXfT8IZor39yR9xIQNpYwg78jvKHIDWW+K3tHdiCkcvq8Wt0nTzyWr/Pa/Ihqwc5v3qDFNPgVGlH7aK9pxUlzfm3mP8Lfyd31g=="
+  },
+  "update_info": {
+    "changes": [
+      "在軟體裡更新後會直接重新開啟",
+      "啟動時如果有新版，會詢問要不要更新並列出更新內容",
+      "更新後檔名改為 Stevens_toolkit_V4.2.1.exe，舊捷徑要重新建立"
+    ],
+    "force_below": "",
+    "force_versions": [],
+    "reason": "",
+    "sig": "AyMlOx4nLedjH3O5/olVGzw04jxkf62u8EtqdWD7PYTbkTuMPjVCPj42aJOvb+tqSus7IDM/9aUbveIZJA1O+62AsbCDcH4lpIo9a1UZbPHM5tWlWbp1uGxHRIpG814+GzMyglFlibr1loQmiED3pkoWzGxH6jKmuIPSVk2mDc6+aQwTPllXw1KMjKIzUkRPcXMx908GEgKX4cXeXfNqC9qhsnZJVdOycXYxufElD+lJ0nAjyxWdC6c0cyryqkcbsrvBTKapUVqQJI7jZ8rd662VBpCUPnmtC/BIbn/5kRtINgeQd6QwqX6Z5JgVArb/rweIQgkOsZAUHwOWmotnOg=="
   }
 }
