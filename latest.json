@@ -1,17 +1,17 @@
 {
-  "version": "4.1.9",
-  "notes": "主程式檔名改為 Stevens_toolkit；手動檢查更新而沒有新版時會跳出提示。舊授權碼仍可啟用。",
-  "published": "2026-12-30",
-  "filename": "SFRA_Analysis_System_V4.1.9.exe",
-  "size_bytes": 71817228,
-  "sha256": "919da8fe92ca34345f528ca18817a9096ef49bebf04e528674a65c43926e583d",
-  "download_url": "https://github.com/WinIsHonorr/sfra-release-feed/releases/download/v4.1.9/SFRA_Analysis_System_V4.1.9.exe",
-  "sig": "B/STZgGD7bmUoPX3/p5zeD4+11/4LRHsd3Ik8woCc9ltWbYPEEEqJE7/PzfLRYg+bxjEzrOnXn3WrT/R6y+L/syheSDnyR01WDzkw958wge0ACxnZE41X02jL5fOQPkNX91+b2Fjv0aOZWJMMW5QA8NSQFJsgOF3teWyJn63I2eSmNsvAU0L0jnTIwEPo7ZGxEb/AgXYLWTvblKM6CdAH9NJyH46Z2LLnecJQL4bvjP/a5nNvnzXLnR25hGa5+vAnpSZpVPtAngFHYpZbr+MlZaCejwAkCVWgvHmhSe7ldvSzUZZXQRK5wLTXOStoH6cBXnTfrC6BYdSjLi2mhMZrA==",
+  "version": "4.1.10",
+  "notes": "主程式縮小約 16 MB，開啟較快。在軟體裡更新後會改成正式檔名，下載進度改成主題畫面。舊授權碼仍可啟用。",
+  "published": "2027-01-01",
+  "filename": "SFRA_Analysis_System_V4.1.10.exe",
+  "size_bytes": 54887231,
+  "sha256": "3c8f9e4741868de1882e2ebd114e5f0ffebae5c9d698a0ff8e67a491268159ec",
+  "download_url": "https://github.com/WinIsHonorr/sfra-release-feed/releases/download/v4.1.10/SFRA_Analysis_System_V4.1.10.exe",
+  "sig": "I4UP2ehTNrVMQV39rfmAqU16mN07Q/NcVEbLUE/mRvRmvLIfIpDkXxJiyuf7VzI9v8atyN6/GBjA6jox+vQWQbkC5vO3pOORFka/ncphvgQq8MlpLr6daldlci80y82gkW0URcIpVXtxGDqrmfzWYgo9e7sliXBxRdcIrNtN9tlisE+EGYYAIuu2yt+K3p/Et+cifPOE1+at19ueSxputr7+3PnHXHKL+nfFzRIyGETloiWiOCqnnCUzIED58yR61xBc6YLoKKNbQTYaorv4iOcA1Xt6qT9sKLq6kIs4ByBWK+yuNEvxyXUU8hI5UlkH0atEfDiY/JJOfildqskcOg==",
   "renamed": {
-    "filename": "Stevens_toolkit_V4.1.9.exe",
-    "size_bytes": 71817228,
-    "sha256": "919da8fe92ca34345f528ca18817a9096ef49bebf04e528674a65c43926e583d",
-    "download_url": "https://github.com/WinIsHonorr/sfra-release-feed/releases/download/v4.1.9/Stevens_toolkit_V4.1.9.exe",
-    "sig": "qm11ocKDl56J6x+3MeNZaOUXk6c2AFYFhxbixcpZ+7faoN1peraPshyhquFgRK5yX79luoNVGIqtrH3TUZ+R/zwvNDIsUGbm7+ekYMEl+uEP3d6jeOEWPYXJw6aMkKLuces+YU81/YfiMorLICse2x43O538b/qOcKk0B4ppx2jsIkZOKnz+oGZTHesLTwXgW/4QjTSZ3gMC6bB2kMPLb2fAkgaoWaloxmv4qFBRkrrKG7VsqZx4HgIG2uJWkOYF1oWX9nc3gwSE2X+IxVrhvEVqCFEmC+EUXl8xrL/doiqa0qdPhl/nJCkgcxNQxtTS7STa0tVUqWKkNFEicki7Mw=="
+    "filename": "Stevens_toolkit_V4.1.10.exe",
+    "size_bytes": 54887231,
+    "sha256": "3c8f9e4741868de1882e2ebd114e5f0ffebae5c9d698a0ff8e67a491268159ec",
+    "download_url": "https://github.com/WinIsHonorr/sfra-release-feed/releases/download/v4.1.10/Stevens_toolkit_V4.1.10.exe",
+    "sig": "aGXzEaHyqpprMKS0AZgOKVY//YwBNu7R1iwTF0dkyNTvbO09B/KeGXp+L98wK94RzpBxUYe0rrgqDFQco9Q3PFxC6C2QeFM0jVnBLWfj9AFO7oSiVRJzFR7hll1mJLg5JaYjUGiae5eh2doPWC28GO6NamjwybZMVYlCy0fY1vbiN2Ib5H4b8+g/MTVUsx1OTs/HWRtvJg8aiP4h9w97mqUubZoW1BpDkluRHI4sGcFPTAH70ONBMPVXw0txsLfyw8T2ujlOGm40J+F53xKgz9aTfLhxJut3zqO80wqea5MJkLjzBI+2dlChnZs/XwQaXEiQfWXU24XExPragDnayA=="
   }
 }
