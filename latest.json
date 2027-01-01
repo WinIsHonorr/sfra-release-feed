@@ -23,9 +23,9 @@
       "淺色與深色主題下，選取列的曲線色塊與勾選框看得清楚",
       "更新後檔名改為 Stevens_toolkit_V4.2.3.exe，舊捷徑要重新建立"
     ],
-    "force_below": "4.2.2",
+    "force_below": "",
     "force_versions": [],
-    "reason": "比對組合在取消勾選、重排或刪除後可能比到錯的曲線。這一版必須更新。",
-    "sig": "XyH7dZYejWp5w/CsO5O7jzlC4lNVgZvfqNKnBeHfiLOAmM1sig/UJdDFpjCzhyRZ8fun9L0ORcvH9gMSGxKdVNnzstFkk9nEfu8Exn9hxclz2bW5ubXJi4F9UKORWUdiRLghnIeJtbf3pBPvZRqWkKPk9MC3eWm+920UbsPDn2WP4ivYGaYBk3nQ6csf+gxkdDVYVGXGVt56b9GUB9v1k8PxOd/+kIiiCn+YYdXxFVvsQAuwW+x1rIa4lHgSlsKgkXeuMdPJ+4aCEC2RO8UCq3n7vl+dNFTCTC9asV+1awMmEsWDfFV1a4xg2XYkwGnvXKTuptZehRbv1Js5zE+rIA=="
+    "reason": "",
+    "sig": "AwapZWlvGQPH3WdO0ToezZL7btncCBDNu5mBZADABv7KUPOkyULggKx5RlclVbvZxved4NXgXunBg2C/FptiOzKNQ0ApDNW4vZkDvSORDyeKLdg3txLS92JX3zvNKBuldevACWStJwRie6v3heD02+GiMa4RLarDJ3UK7kXhFvrGbVU28jc4H/btMdMyrnWbyLcJO+K+K+iViVrc+2rglZcYVtLLM9bKF2TvCTM3YfftgObaZ8FYBKKtZYLnA1GC51mM0XILnnoSV2e8/EEPLBCb/qashpAwUipIRSrfg2iDtpXtprf6p+NqE55YdbObVjm6qIBv6qPskyfX2jq9MA=="
   }
 }
