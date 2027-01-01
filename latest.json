@@ -1,28 +1,29 @@
 {
-  "version": "4.2.1",
-  "notes": "從舊版在軟體裡更新後會直接重新開啟。更新時看得到這一版改了什麼。舊授權碼仍可啟用。",
+  "version": "4.2.2",
+  "notes": "主圖、診斷中心與 PDF 用同一套比對組合。比較組合取消勾選後不會比到錯的曲線。這一版必須更新。舊授權碼仍可啟用。",
   "published": "2027-01-01",
-  "filename": "SFRA_Analysis_System_V4.2.1.exe",
-  "size_bytes": 54898243,
-  "sha256": "766d67beb495ffccf56a3b0b3ca8315e97cc835d4e289515f6fb63e9684c7cf4",
-  "download_url": "https://github.com/WinIsHonorr/sfra-release-feed/releases/download/v4.2.1/SFRA_Analysis_System_V4.2.1.exe",
-  "sig": "PY0IMHBHb468InKoIiyOQO9gAjyr6irhr0Wju5GCxfIcxbmeEepoQnkNFSbHGrgMgBzkXWMg2+PakAokkEzW9jhsf5dTAr0Qgz2bUtviYM+VthozJT5/8WEwMPTb8gD8RFyALjD61KMaNeqWR3RjZpLGRNQBJ+j4dvxvoF7SdH+vZYxW6HDRUmoqmmt2ucBScJKJg4ZppWY5uYqM++bqUcof9JGptTITnNtzvP2+IzzxjRNbwn0pa8P4dfm6Wgxpvq+fInaKAOegj1WABirxpkkTN+tF6iepMte7TqmvbA8zn+rLXfv100SSyibz7t4CeK5rg5YvpnP6SJXicX56RA==",
+  "filename": "SFRA_Analysis_System_V4.2.2.exe",
+  "size_bytes": 54851178,
+  "sha256": "0aaaa884f10b27a86409b7a938067bdb151229b76e656a655f9bea5ca9734a00",
+  "download_url": "https://github.com/WinIsHonorr/sfra-release-feed/releases/download/v4.2.2/SFRA_Analysis_System_V4.2.2.exe",
+  "sig": "Qfht7TSKXhbf3miXkzfpe86d4qeYnj8jH4lKzXhi2WbbP4l/6TifwLK9q2aO70sWuFdOruO09Dx/0x9Hiu8UAJVgkU3TeHwnxhjAOwtQeZcnRE4zWkCNg/hFu2FcBpHk59yw6T0K6WBSSxS3RKT8yPX+GLhepiNRKI+cJFglprTwmuExbjH25RwCiOQiFvw7bPyKkW8h/Sw/9FGb+y3lp3Y3efqRCbCORYPeKMOpEmsy5RiDBH85AYPsCKYuiarGo15hEOSZGqB+mt6wNnipf162ugPAHdItlhEyB07yOO/4GxejADbcHhgImkigUN+6BhaqOuH2F+RDwB5HKQotqg==",
   "renamed": {
-    "filename": "Stevens_toolkit_V4.2.1.exe",
-    "size_bytes": 54898243,
-    "sha256": "766d67beb495ffccf56a3b0b3ca8315e97cc835d4e289515f6fb63e9684c7cf4",
-    "download_url": "https://github.com/WinIsHonorr/sfra-release-feed/releases/download/v4.2.1/Stevens_toolkit_V4.2.1.exe",
-    "sig": "qYZg9cAyke7NhOMmKaNHP2fcJ6VpR1PuF+KMACdhSWm+PYng03+Mz23R/AUyp2sZHKkuzVklz9epYquaw+n1gZwMKPU38htZu84OI9d7pDlpDfRGS82ZiI2q0Ty3BK3OZm6qp/qcheIzJdQ0ozCuaKNyTtYyox6AAMKru0R/MNcWS4VXIxRgVQ48sM7E+8a50WuZp3uh3+1xK6Jsa3NlqK2YB97yDsSfx3/xRwZj2lfwqy612oDKgXfT8IZor39yR9xIQNpYwg78jvKHIDWW+K3tHdiCkcvq8Wt0nTzyWr/Pa/Ihqwc5v3qDFNPgVGlH7aK9pxUlzfm3mP8Lfyd31g=="
+    "filename": "Stevens_toolkit_V4.2.2.exe",
+    "size_bytes": 54851178,
+    "sha256": "0aaaa884f10b27a86409b7a938067bdb151229b76e656a655f9bea5ca9734a00",
+    "download_url": "https://github.com/WinIsHonorr/sfra-release-feed/releases/download/v4.2.2/Stevens_toolkit_V4.2.2.exe",
+    "sig": "ZrsyOMbM5eJpH3fmlhjHJZo/r5JwAeh6/fo+Cr0ovUKhDwFTpx+37eIes9gpwf4TsjFYJBv37pVpbimPCI+CeALjQOVNI2KC0ekkiRu/f5SUnb0ye4e+Rafo6He7mDxVO+F/2cFdCyMFG+hQvVoOYW2spFd//denEG4mSH/aND5DE+r1yeFp2Vg4MiqQwJbslbthdD1JM2r05XSKBVcJWLG4HonvywDq83IgT2KiCGaFTdZGnffA6uW8oKoBKaA3YP/cqCOga8SSCd+JpZuMJ1wJJu3L5jz4VP/32gtD07vjAd7BT5I1aAW5otphp/ph9mdVmR9pNNpz0GltWpSd7A=="
   },
   "update_info": {
     "changes": [
-      "在軟體裡更新後會直接重新開啟",
-      "啟動時如果有新版，會詢問要不要更新並列出更新內容",
-      "更新後檔名改為 Stevens_toolkit_V4.2.1.exe，舊捷徑要重新建立"
+      "比較組合取消勾選或重排後，不會再比到錯的曲線",
+      "有基準線、原廠對現地或明確配對時，主圖、診斷中心與 PDF 列出相同比對",
+      "狀態卡顯示實際可比對組數；明確配對會顯示配對模式 x/N",
+      "更新後檔名改為 Stevens_toolkit_V4.2.2.exe，舊捷徑要重新建立"
     ],
-    "force_below": "",
+    "force_below": "4.2.2",
     "force_versions": [],
-    "reason": "",
-    "sig": "AyMlOx4nLedjH3O5/olVGzw04jxkf62u8EtqdWD7PYTbkTuMPjVCPj42aJOvb+tqSus7IDM/9aUbveIZJA1O+62AsbCDcH4lpIo9a1UZbPHM5tWlWbp1uGxHRIpG814+GzMyglFlibr1loQmiED3pkoWzGxH6jKmuIPSVk2mDc6+aQwTPllXw1KMjKIzUkRPcXMx908GEgKX4cXeXfNqC9qhsnZJVdOycXYxufElD+lJ0nAjyxWdC6c0cyryqkcbsrvBTKapUVqQJI7jZ8rd662VBpCUPnmtC/BIbn/5kRtINgeQd6QwqX6Z5JgVArb/rweIQgkOsZAUHwOWmotnOg=="
+    "reason": "比對組合在取消勾選、重排或刪除後可能比到錯的曲線。這一版必須更新。",
+    "sig": "bUF90GKguoXsA6XDLVxpLtaaO+BlYhw/rRzzHM1CEXs8DmJiBW4y8chpMC6Bf+NuuMe4z2jnRLfbT9ioTxuIyU/3eb2L0Mj9Pza7qheAAh68VPQjXOn1nFm1dLjRpsr2ucgWfwjcs/9u6IU8yMOY400MA4QAl3pkUAjaw1QBsuNB0K0fj+KegGYHGx9Y4lZJd8oFF6s/x8feo9Q+QVWEPorA509Z6SVtuXx6WC5uMbKoIiTCDSQtwuI9SiDIzpNLMhYqpS+vp88RAAbVlmmDFSDPKbw7n3uxg/XDuFtFAjPPR3ZjKtmv6K/+NMv/IzDyrojpAJFuY0DCLhRwtg6z8A=="
   }
 }
