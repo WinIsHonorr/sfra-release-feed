@@ -3,15 +3,15 @@
   "notes": "從舊版在軟體裡更新後會直接重新開啟，不再跳出錯誤。舊授權碼仍可啟用。",
   "published": "2027-01-01",
   "filename": "SFRA_Analysis_System_V4.2.0.exe",
-  "size_bytes": 54899162,
-  "sha256": "8e1e6381eb3cfcf88583e4edf49d69e9247e25984056a905296235b8f9fdd764",
+  "size_bytes": 54898902,
+  "sha256": "d4b383d9e887cf6d5bb039a8fe6217b605f8e3e6b1187aab94c22113353c1b4e",
   "download_url": "https://github.com/WinIsHonorr/sfra-release-feed/releases/download/v4.2.0/SFRA_Analysis_System_V4.2.0.exe",
-  "sig": "Bv5oBY7RXaJmNTy7+aF5pxw+RLXC6eZ9zHSJt1YwvBlrclzJD0+nbGVhtoafGAMHyRn8mKzjUvUS91fjhqcc8SjZPzTYWzM1IjgMGHOzyxnTR/ad9j0yBHZmXgJxvCszTrxbkgVDnVANeDTDpONfTRSLzC8FJnCeXN83c1dDLipWbmdedpAxsLRxAYCqQ6YIY4u4eNeehxufQF5ud+pHyD/uzNJxGVF+hfxlLJjK2lXu4AZ0tfj+bCptenmAg/ioUb9kw7iVyzFQcGQbu8rus4vxnzgC5a+AuoxpqCvSFV42PkgEyjMfvpR1HswsmILbp45Hc1tKG21xAdNajyu7hQ==",
+  "sig": "cemwLnfRSfBWoxRw6gKuHxk47r0FbHA62pksjeryKjkHHl+L6pe2pNodFU4llZEXTR9juverWZ/phuB786kUOqc6wDnk6dp88vSCmJJAQg+a/SpWgua+1CFZF6GNcPj0OobnS1RAuL7ew0YHhrMuJ6FBVbN4KADFSUoIuiePpEjSjdciAiju7sl5xheBZf+k/PO8m19wl0+k1nRiZNK4liikgq1if6ZSAm/kHnAoPQuKyIBYff0jeAuJPwv06XN8MSFClZBBXhdvkoQ74LRLkXEAObOKbH4eN5L6+g60vND7Zr7hSqbESXpFQhjTBJgrWsr97b+8cdG1JSLIix2Mqg==",
   "renamed": {
     "filename": "Stevens_toolkit_V4.2.0.exe",
-    "size_bytes": 54899162,
-    "sha256": "8e1e6381eb3cfcf88583e4edf49d69e9247e25984056a905296235b8f9fdd764",
+    "size_bytes": 54898902,
+    "sha256": "d4b383d9e887cf6d5bb039a8fe6217b605f8e3e6b1187aab94c22113353c1b4e",
     "download_url": "https://github.com/WinIsHonorr/sfra-release-feed/releases/download/v4.2.0/Stevens_toolkit_V4.2.0.exe",
-    "sig": "dhC+lxKAqy2PnjoXqMecBDDz4T9mM0G0ypfNVlxS5JVm7PKwm87bSlsYN2JYkPo+oSVYy3jr5MhovAo4ZN6m8RQ1ZaunhyRT6yQbLevjzmjzhtLo24i/Ccj+ihDcpyRAjU6tZBJvOzKM4X97D61VkXvCJ8sVQvfqOmRaAvnZx/K7w7txAeadmNffk3SqMYIZQpuQTdfgivPU0tzqdPWrAVqFqcebKs9xfM8/Z7fp18/63P5PRsEDin/HeHszG0O71qd2vz1hsGaJeU1KvYoCfDKh59hu1mox/FBBerwhtctS5Ot5tI55ZyXZ0s7kGciO84g0y2CjJXVpoKmXW5NgZQ=="
+    "sig": "M3W3OxxRvQkgJeWw0qG9w/qRDPU2OHg390hU0EA1wDtv+dv/XVZwPt1SG8Pvd5B1jdTseFsmyYJHtbtPzihT6vBI7sOKo02yizifs+3gFH2kndINutPyJfM0kbRrX2mpBCGsX72MS/StkTjw3m2U/non1Gh5t0ugdYtwF3Rc9tAqQFPffgVN8hsX9SokGKIuMUBxZ2pYkfpTwgDwvTeiXxKHA7btCO9r+Q6emONh3nWuvoRuXiLWzImTd+fUDlzRjVVIXiX1fgAuQYvxqgtPawyWZCa+cCPjwjOW6BlhnOgw98hw/bj9mznrueE/f6R6b10A3B5Cr96HYsfq84OizA=="
   }
 }
