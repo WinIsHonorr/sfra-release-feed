@@ -2,18 +2,11 @@
   "version": "4.2.4",
   "notes": "本機授權紀錄改為簽章保存。系統時間被往回調時，時長與到期授權不再被延長。啟動更新詢問改在同一視窗顯示下載進度與速度。舊授權碼仍可啟用。",
   "published": "2027-01-02",
-  "filename": "SFRA_Analysis_System_V4.2.4.exe",
+  "filename": "Stevens_toolkit_V4.2.4.exe",
   "size_bytes": 54890873,
   "sha256": "436ebded8e9693bb7e4a977b8154e27bb60edc2638d64dc390ddcf6d7be189d6",
-  "download_url": "https://github.com/WinIsHonorr/sfra-release-feed/releases/download/v4.2.4/SFRA_Analysis_System_V4.2.4.exe",
-  "sig": "e9RxLDCamTI9Egg8EfsXW0RfU9o6w5oqtcTV7ei5Cc+A+bqqTvZi8QRTgIkcXsjVzX+BYGSOi4cmabzaCmpIV1Yhy/1M2/SXzK9rklS7HW9Ihnze8S7SNgJeexswpJjFIlCn+AQM7Jy6caDPhh9XBQGKBtBUozgkOpwN3cdNvGtDkc9yGM5N3mfgkP9TDsdCecJWofTXI2gY2CTTmIftocYFb8q0x0Arls082oPileirUybvHiMs/XY+n38QZHuItXnCxX3da+iShBAAEtHXLqxuoyTgNqcNXIhOLs66ZQ0lMKlOM9CGdAH+1oRvSHP0miOsJiRoXMErnd0TpkB+eQ==",
-  "renamed": {
-    "filename": "Stevens_toolkit_V4.2.4.exe",
-    "size_bytes": 54890873,
-    "sha256": "436ebded8e9693bb7e4a977b8154e27bb60edc2638d64dc390ddcf6d7be189d6",
-    "download_url": "https://github.com/WinIsHonorr/sfra-release-feed/releases/download/v4.2.4/Stevens_toolkit_V4.2.4.exe",
-    "sig": "PcR48zWmcOOepx0fQ4aT3a0G92zc0ATmeF9JODEfPfUJwS7bPATTNl2Nt5rjJysoIVvPVpMgaytokYPcCk4xjm1xeoAFuhubxY+dSNeVXzjFC2jW+ipYxDHF0RZOEhf9vYzY855l2ecDLqE44cOOytHiAj4KCTA4SaKhdjKM+oUUuAcaho+supmrJnLNAd8yCGZiQKBuUfgkFdAl4LUGdQO8elUewqPtl5oRbGBcCFN3AG7OvtvaUdVielVDKbiFUsx48+ntNxpUPMXLeG3zQ59j12ZEovniO3AsE0ndB3JforwpjERvLEULJ/GiCZRtmayw274hDAP5+Eri/WSlGg=="
-  },
+  "download_url": "https://github.com/WinIsHonorr/sfra-release-feed/releases/download/v4.2.4/Stevens_toolkit_V4.2.4.exe",
+  "sig": "PcR48zWmcOOepx0fQ4aT3a0G92zc0ATmeF9JODEfPfUJwS7bPATTNl2Nt5rjJysoIVvPVpMgaytokYPcCk4xjm1xeoAFuhubxY+dSNeVXzjFC2jW+ipYxDHF0RZOEhf9vYzY855l2ecDLqE44cOOytHiAj4KCTA4SaKhdjKM+oUUuAcaho+supmrJnLNAd8yCGZiQKBuUfgkFdAl4LUGdQO8elUewqPtl5oRbGBcCFN3AG7OvtvaUdVielVDKbiFUsx48+ntNxpUPMXLeG3zQ59j12ZEovniO3AsE0ndB3JforwpjERvLEULJ/GiCZRtmayw274hDAP5+Eri/WSlGg==",
   "update_info": {
     "changes": [
       "本機授權紀錄改為簽章保存，並另存備援",
