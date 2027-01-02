@@ -1,31 +1,31 @@
 {
-  "version": "4.2.3",
-  "notes": "頻段沒量完時改顯示部分頻段未量測。比較組合刪改後不會留下舊配對。PDF 頁碼連續，選取列色塊與勾選框也看得清楚。舊授權碼仍可啟用。",
+  "version": "4.2.4",
+  "notes": "本機授權紀錄改為簽章保存。系統時間被往回調時，時長與到期授權不再被延長。啟動更新詢問改在同一視窗顯示下載進度與速度。舊授權碼仍可啟用。",
   "published": "2027-01-02",
-  "filename": "SFRA_Analysis_System_V4.2.3.exe",
-  "size_bytes": 54840955,
-  "sha256": "08cad8370bd899d07c5567f3016573b450c33ed4c6a5503b504ff6070266ff56",
-  "download_url": "https://github.com/WinIsHonorr/sfra-release-feed/releases/download/v4.2.3/SFRA_Analysis_System_V4.2.3.exe",
-  "sig": "s/jBevCIeMtMZ4odhPocdinnn01v5DycY6YNDXEApDA4g7iDFtniR+wcfqz7BCAQwt6Qn7nj2XzgPA2Gu+c+s8mSTGmoT5+Rsh09Kq7J7nDbeoAbhomTB/LYD1KBGMEDpmE3LacWaCMSxRaqQTDFrZpnZy1QfjXcaYMaWI0phDZCsC22osY/P6bP9A3cRBFVitk5JEzZF2+Ra+/Rqmfj75ArGLswgF7akqIx+GjhGbvV6SOlXY8sqt5whqMV2lrBlL/0g6kulpmtGxBjfQGyAikct2DTe+ZH6UjNPTZYVK/e0rXH4fZgFg3KTDQcI6MmvuYYG5Uz0qVxUZmcoXv4WA==",
+  "filename": "SFRA_Analysis_System_V4.2.4.exe",
+  "size_bytes": 54890873,
+  "sha256": "436ebded8e9693bb7e4a977b8154e27bb60edc2638d64dc390ddcf6d7be189d6",
+  "download_url": "https://github.com/WinIsHonorr/sfra-release-feed/releases/download/v4.2.4/SFRA_Analysis_System_V4.2.4.exe",
+  "sig": "e9RxLDCamTI9Egg8EfsXW0RfU9o6w5oqtcTV7ei5Cc+A+bqqTvZi8QRTgIkcXsjVzX+BYGSOi4cmabzaCmpIV1Yhy/1M2/SXzK9rklS7HW9Ihnze8S7SNgJeexswpJjFIlCn+AQM7Jy6caDPhh9XBQGKBtBUozgkOpwN3cdNvGtDkc9yGM5N3mfgkP9TDsdCecJWofTXI2gY2CTTmIftocYFb8q0x0Arls082oPileirUybvHiMs/XY+n38QZHuItXnCxX3da+iShBAAEtHXLqxuoyTgNqcNXIhOLs66ZQ0lMKlOM9CGdAH+1oRvSHP0miOsJiRoXMErnd0TpkB+eQ==",
   "renamed": {
-    "filename": "Stevens_toolkit_V4.2.3.exe",
-    "size_bytes": 54840955,
-    "sha256": "08cad8370bd899d07c5567f3016573b450c33ed4c6a5503b504ff6070266ff56",
-    "download_url": "https://github.com/WinIsHonorr/sfra-release-feed/releases/download/v4.2.3/Stevens_toolkit_V4.2.3.exe",
-    "sig": "NnbF6vqE0I3ADL8IgYcmoaWcAbUmZrtx5WzU8kNc3FIlCiQWjjEzljWz4wp0uqDmVXOvzmJNurXte1CDhelSQRL1hyRPIoNdYKt3FVBbkXJEu9jnUa2UQtIvXbB9I6bALyENBwEccnCDMMSaqZXwMlVAHuwGYhAp7z+xxvqPdRkRMnvBkGJZ8f9Fb00iB/dIPsdhB8MuiT/ueHCY8tM7ZKHWmngeVjgxU4fKvi35RvKtW8TYNqZ/K5kbyRZ4Pj+rqIu1/U18DEam4q+0LzcOQZkggr2af+pMHlIYJ/tjDBzA8KDlXAAo1ADN4z8FdFaGeF0e4uFXe2DcJPBTnmOwjQ=="
+    "filename": "Stevens_toolkit_V4.2.4.exe",
+    "size_bytes": 54890873,
+    "sha256": "436ebded8e9693bb7e4a977b8154e27bb60edc2638d64dc390ddcf6d7be189d6",
+    "download_url": "https://github.com/WinIsHonorr/sfra-release-feed/releases/download/v4.2.4/Stevens_toolkit_V4.2.4.exe",
+    "sig": "PcR48zWmcOOepx0fQ4aT3a0G92zc0ATmeF9JODEfPfUJwS7bPATTNl2Nt5rjJysoIVvPVpMgaytokYPcCk4xjm1xeoAFuhubxY+dSNeVXzjFC2jW+ipYxDHF0RZOEhf9vYzY855l2ecDLqE44cOOytHiAj4KCTA4SaKhdjKM+oUUuAcaho+supmrJnLNAd8yCGZiQKBuUfgkFdAl4LUGdQO8elUewqPtl5oRbGBcCFN3AG7OvtvaUdVielVDKbiFUsx48+ntNxpUPMXLeG3zQ59j12ZEovniO3AsE0ndB3JforwpjERvLEULJ/GiCZRtmayw274hDAP5+Eri/WSlGg=="
   },
   "update_info": {
     "changes": [
-      "頻段沒量完時，主圖、診斷中心與 PDF 改顯示部分頻段未量測",
-      "狀態卡依實際判定顯示；比較組合刪改後會解除舊配對",
-      "明確配對變成 0 組時，差異子圖不再自己選前兩條",
-      "略過診斷頁或說明頁時，PDF 頁碼仍連續",
-      "淺色與深色主題下，選取列的曲線色塊與勾選框看得清楚",
-      "更新後檔名改為 Stevens_toolkit_V4.2.3.exe，舊捷徑要重新建立"
+      "本機授權紀錄改為簽章保存，並另存備援",
+      "系統時間往回調超過 15 分鐘時，會提示校正後重新開啟",
+      "已啟用的電腦不必重新輸入授權碼",
+      "啟動更新詢問改項目列，立即更新後同一視窗顯示下載進度與速度",
+      "必須更新一出現就下載並列出更新內容，完成後仍要按立即重啟",
+      "更新後檔名改為 Stevens_toolkit_V4.2.4.exe，舊捷徑要重新建立"
     ],
-    "force_below": "",
+    "force_below": "4.2.4",
     "force_versions": [],
-    "reason": "",
-    "sig": "AwapZWlvGQPH3WdO0ToezZL7btncCBDNu5mBZADABv7KUPOkyULggKx5RlclVbvZxved4NXgXunBg2C/FptiOzKNQ0ApDNW4vZkDvSORDyeKLdg3txLS92JX3zvNKBuldevACWStJwRie6v3heD02+GiMa4RLarDJ3UK7kXhFvrGbVU28jc4H/btMdMyrnWbyLcJO+K+K+iViVrc+2rglZcYVtLLM9bKF2TvCTM3YfftgObaZ8FYBKKtZYLnA1GC51mM0XILnnoSV2e8/EEPLBCb/qashpAwUipIRSrfg2iDtpXtprf6p+NqE55YdbObVjm6qIBv6qPskyfX2jq9MA=="
+    "reason": "【安全性】本機授權與時鐘檢查已更新，請立即安裝這一版",
+    "sig": "S0a9jFtgyqtHBe84jhdIf3iFbfOkToyf2XUy3clqELqJ+rmTVAEQbhELgnlTLIui+CAFPTVRYWD/Hz7sOH3/mWWWCEWONY+XOxWyCS0iY2GYKWT7NYBI9TmelIktBymdrbwMARe7iVT9h61oJeX6znztXDv/JqSopKs+/BB4qb9nZ4bCaneMiOGvmHsHJ6k7XRMIDTvVFe/hcWl9v1Sepvv2rLVKkhyJ7YfLgMuYT+ODW+Kk8GXx3eL9vo/4vfI28LWK/jq6Y4GI5IiYzfPj4YpmzKko7rUBBoQ/HrRvlSgx8u95sy5GNozgJpmhI+q/HT4md+u7UqDx5q2nSbq9xA=="
   }
 }
